@@ -1,0 +1,16 @@
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\bin\Debug\Pokemon1.exe.config
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\bin\Debug\Pokemon1.exe
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\bin\Debug\Pokemon1.pdb
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.csproj.AssemblyReference.cache
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.Form1.resources
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.Properties.Resources.resources
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.csproj.GenerateResource.cache
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.exe
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.pdb
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\bin\Debug\dominio3.dll
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\bin\Debug\negocio.dll
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\bin\Debug\dominio3.pdb
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\bin\Debug\negocio.pdb
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.csproj.Up2Date
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\Pokemon1\obj\Debug\Pokemon1.frmAltaPokemon.resources

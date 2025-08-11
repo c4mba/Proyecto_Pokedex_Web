@@ -1,0 +1,11 @@
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\bin\Debug\net8.0-windows\dominio.deps.json
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\bin\Debug\net8.0-windows\dominio.dll
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\bin\Debug\net8.0-windows\dominio.pdb
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\obj\Debug\net8.0-windows\dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\obj\Debug\net8.0-windows\dominio.AssemblyInfoInputs.cache
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\obj\Debug\net8.0-windows\dominio.AssemblyInfo.cs
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\obj\Debug\net8.0-windows\dominio.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\obj\Debug\net8.0-windows\dominio.dll
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\obj\Debug\net8.0-windows\refint\dominio.dll
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\obj\Debug\net8.0-windows\dominio.pdb
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\dominio\obj\Debug\net8.0-windows\ref\dominio.dll

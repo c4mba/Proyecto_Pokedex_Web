@@ -1,0 +1,9 @@
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\bin\Debug\negocio.dll
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\bin\Debug\negocio.pdb
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\bin\Debug\dominio3.dll
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\bin\Debug\dominio3.pdb
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\obj\Debug\negocio.csproj.AssemblyReference.cache
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\obj\Debug\negocio.csproj.CoreCompileInputs.cache
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\obj\Debug\negocio.csproj.Up2Date
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\obj\Debug\negocio.dll
+C:\Users\angel\Desktop\betox\c# nivel 2\Pokemon\negocio\obj\Debug\negocio.pdb

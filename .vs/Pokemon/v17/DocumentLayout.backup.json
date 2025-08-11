@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\pokedex-web\\miperfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\miperfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\pokedex-web\\miperfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\miperfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|c:\\users\\angel\\desktop\\betox\\c# nivel 2\\pokemon\\pokedex-web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\pokedex-web\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|c:\\users\\angel\\desktop\\betox\\c# nivel 2\\pokemon\\pokedex-web\\validacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\validacion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|c:\\users\\angel\\desktop\\betox\\c# nivel 2\\pokemon\\pokedex-web\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\login.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\pokedex-web\\formulariopokemon.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\formulariopokemon.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\pokedex-web\\error.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\error.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\pokedex-web\\master.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9727E0-C458-405F-933E-A86F06DE0028}|Pokedex-Web\\Pokedex-Web.csproj|solutionrelative:pokedex-web\\master.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F18C5AB-89E5-4B04-87A9-681737CD7F74}|Pokemon1\\Pokemon1.csproj|C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\pokemon1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{3F18C5AB-89E5-4B04-87A9-681737CD7F74}|Pokemon1\\Pokemon1.csproj|solutionrelative:pokemon1\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Global.asax.cs",
+              "RelativeDocumentMoniker": "Pokedex-Web\\Global.asax.cs",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Global.asax.cs",
+              "RelativeToolTip": "Pokedex-Web\\Global.asax.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T22:31:43.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Error.aspx",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Error.aspx",
+              "RelativeDocumentMoniker": "Pokedex-Web\\Error.aspx",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Error.aspx",
+              "RelativeToolTip": "Pokedex-Web\\Error.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T23:03:09.023Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Master.Master.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Master.Master.cs",
+              "RelativeDocumentMoniker": "Pokedex-Web\\Master.Master.cs",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Master.Master.cs",
+              "RelativeToolTip": "Pokedex-Web\\Master.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T22:44:42.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Login.aspx.cs",
+              "RelativeDocumentMoniker": "Pokedex-Web\\Login.aspx.cs",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Login.aspx.cs",
+              "RelativeToolTip": "Pokedex-Web\\Login.aspx.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAowC0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T22:03:00.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MiPerfil.aspx",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\MiPerfil.aspx",
+              "RelativeDocumentMoniker": "Pokedex-Web\\MiPerfil.aspx",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\MiPerfil.aspx",
+              "RelativeToolTip": "Pokedex-Web\\MiPerfil.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-06-30T22:17:55.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormularioPokemon.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\FormularioPokemon.aspx.cs",
+              "RelativeDocumentMoniker": "Pokedex-Web\\FormularioPokemon.aspx.cs",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\FormularioPokemon.aspx.cs",
+              "RelativeToolTip": "Pokedex-Web\\FormularioPokemon.aspx.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAowJ0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T22:17:14.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MiPerfil.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\MiPerfil.aspx.cs",
+              "RelativeDocumentMoniker": "Pokedex-Web\\MiPerfil.aspx.cs",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\MiPerfil.aspx.cs",
+              "RelativeToolTip": "Pokedex-Web\\MiPerfil.aspx.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAQwCwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-30T22:23:58.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.aspx",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Login.aspx",
+              "RelativeDocumentMoniker": "Pokedex-Web\\Login.aspx",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Login.aspx",
+              "RelativeToolTip": "Pokedex-Web\\Login.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-06T22:49:56.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Validacion.cs",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Validacion.cs",
+              "RelativeDocumentMoniker": "Pokedex-Web\\Validacion.cs",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokedex-Web\\Validacion.cs",
+              "RelativeToolTip": "Pokedex-Web\\Validacion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T23:09:44.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokemon1\\App.config",
+              "RelativeDocumentMoniker": "Pokemon1\\App.config",
+              "ToolTip": "C:\\Users\\angel\\Desktop\\betox\\c# nivel 2\\Pokemon\\Pokemon1\\App.config",
+              "RelativeToolTip": "Pokemon1\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-02-18T20:15:12.069Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
